@@ -1,4 +1,4 @@
-<img width="1440" height="3120" alt="Screenshot_20260526_163118_WeChat(1)" src="https://github.com/user-attachments/assets/da9e78aa-2716-4132-bc57-d5c36543286b" /># 🤖 Chatbot - 基于 Deepseek 的智能聊天系统
+🤖 Chatbot - 基于 Deepseek 的智能聊天系统
 
 基于 Deepseek API 构建的一套**聊天风格蒸馏 + 智能回复系统**。
 
