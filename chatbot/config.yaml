@@ -1,0 +1,20 @@
+# Deepseek API 配置
+deepseek:
+  api_key: "sk-e21f580179794a1b8fa09a6c7cd57de0"  # Deepseek API Key
+  model: "deepseek-chat"
+  base_url: "https://api.deepseek.com"
+  max_tokens: 2000
+  temperature: 0.9
+
+# 微信配置（WeChatFerry）
+wechat:
+  target_name: "B的微信名"   # 要自动回复的目标人物微信名
+  target_wxid: ""             # 目标人物微信ID（可选，程序会自动获取）
+  check_interval: 300         # 主动发起对话检查间隔（秒），默认5分钟
+  cooldown_after_reply: 300   # 回复后冷却时间（秒），避免回复风暴
+  cooldown_after_initiate: 3600  # 主动发起后冷却时间（秒）
+
+# 蒸馏配置
+distill:
+  batch_size: 5000            # 每次蒸馏处理的对话条数
+  profile_path: "data/processed/distillation.json"

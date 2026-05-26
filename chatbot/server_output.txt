@@ -1,0 +1,29 @@
+
+==================================================
+   [使用端] 纯聊天界面
+==================================================
+
+[1/4] 加载关系画像...
+  >> A性格: 你叫刘家知，你是一个温柔体贴的人，性格偏内向但对待亲近的人会很热情。你喜欢用轻松...
+
+[2/4] 初始化API客户端...
+  >> 模型: deepseek-chat
+
+[3/4] 加载记忆与风格...
+  >> 10 条记忆已加载
+
+[4/4] 启动Web服务...
+
+  >> ngrok启动失败: ngrok client exception, API returned 502: {"error_code":103,"status_code":502,"msg":"failed to start tunnel","details":{"err":"failed to start tunnel: The endpoint 'https://glutton-dating-synthetic.ngrok-free.dev' is already online. Either\n1. stop your existing endpoint first, or\n2. start both endpoints with `--pooling-enabled` to load balance between them.\r\n\r\nERR_NGROK_334\r\n"}}
+
+
+==================================================
+   本地访问: http://127.0.0.1:5001
+   局域网访问: http://0.0.0.0:5001
+   聊天对象: 源源 (哥哥的风格)
+   风格/记忆由管理端统一控制
+   按 Ctrl+C 退出
+==================================================
+
+ * Serving Flask app 'web_user'
+ * Debug mode: off

@@ -1,0 +1,23 @@
+INFO:pyngrok.ngrok:Opening tunnel named: http-5001-f8a02a70-185d-43f5-bf55-c7467886b3ba
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:36+0800 lvl=info msg="no configuration paths supplied"
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:36+0800 lvl=info msg="using configuration at default config path" path=C:\\Users\\ACER\\AppData\\Local\\ngrok\\ngrok.yml
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:36+0800 lvl=info msg="open config file" path=C:\\Users\\ACER\\AppData\\Local\\ngrok\\ngrok.yml err=nil
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:36+0800 lvl=info msg="FIPS 140 mode" enabled=false
+WARNING:pyngrok.process.ngrok:t=2026-05-26T02:28:36+0800 lvl=warn msg="can't bind default web address, trying alternatives" obj=web addr=127.0.0.1:4040
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:36+0800 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4042 allow_hosts=[]
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg="client session established" obj=tunnels.session
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg="tunnel session started" obj=tunnels.session
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg=start pg=/api/tunnels id=c3b2e567a59a84b0
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg=end pg=/api/tunnels id=c3b2e567a59a84b0 status=200 dur=0s
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg=start pg=/api/tunnels id=6fff285fa079791f
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg=end pg=/api/tunnels id=6fff285fa079791f status=200 dur=0s
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg=start pg=/api/tunnels id=8df5f40480d2c19d
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg=end pg=/api/tunnels id=8df5f40480d2c19d status=200 dur=0s
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:37+0800 lvl=info msg=start pg=/api/tunnels id=0ba943e3d475313a
+WARNING:pyngrok.process.ngrok:t=2026-05-26T02:28:38+0800 lvl=warn msg="failed to start tunnel" pg=/api/tunnels id=0ba943e3d475313a err="failed to start tunnel: The endpoint 'https://glutton-dating-synthetic.ngrok-free.dev' is already online. Either\n1. stop your existing endpoint first, or\n2. start both endpoints with `--pooling-enabled` to load balance between them.\r\n\r\nERR_NGROK_334\r\n"
+INFO:pyngrok.process.ngrok:t=2026-05-26T02:28:38+0800 lvl=info msg=end pg=/api/tunnels id=0ba943e3d475313a status=502 dur=275.9894ms
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://172.29.232.223:5001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
